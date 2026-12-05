@@ -1,4 +1,4 @@
-import os
+nimport os
 import json
 from flask import Flask, request, jsonify, send_from_directory
 import gspread
@@ -9,7 +9,7 @@ app = Flask(__name__)
 # 🔹 Charger les variables d’environnement Render
 GOOGLE_CREDS_JSON = os.getenv("GOOGLE_CREDS_JSON")
 SHEET_ID = os.getenv("SHEET_ID")
-RESET_PASSWORD = os.getenv("RESET_PASSWORD", "Sourdeval2026")
+RESET_PASSWORD = os.getenv("RESET_PASSWORD", "Miquelon2026")
 
 # 🔹 Connexion à Google Sheets
 def get_gsheet():
