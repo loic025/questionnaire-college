@@ -40,17 +40,9 @@
     <select name="classe" required>
       <option value="">--Choisir--</option>
       <option>6è1</option>
-      <option>6è2</option>
-      <option>6è3</option>
       <option>5è1</option>
-      <option>5è2</option>
-      <option>5è3</option>
       <option>4è1</option>
-      <option>4è2</option>
-      <option>4è3</option>
       <option>3è1</option>
-      <option>3è2</option>
-      <option>3PM</option>
     </select>
 
     <label>Sexe :</label>
@@ -64,21 +56,24 @@
     <label>Année de naissance :</label>
     <select name="annee" required>
       <option value="">--Choisir--</option>
-      <option>2015 ou après</option>
+      <option>2016 ou après</option>
+      <option>2015</option>
       <option>2014</option>
       <option>2013</option>
       <option>2012</option>
-      <option>2011</option>
-      <option>2010 ou avant</option>
+      <option>2011 ou avant</option>
     </select>
 
+    <p>
+      Coche la case qui correspond à ta réponse en tenant compte de ce qui s'est passé depuis le début de l'année scolaire seulement.<br>
+    </p>
     <p class="instructions">1 = Jamais &nbsp;&nbsp;&nbsp; 2 = Parfois &nbsp;&nbsp;&nbsp; 3 = Souvent &nbsp;&nbsp;&nbsp; 4 = Très souvent</p>
     <div id="questions"></div>
     <button type="submit">Envoyer</button>
   </form>
 
   <div id="finalMessage">
-    L’auto-évaluation est terminée. Merci d’avoir participé !
+    L’auto-évaluation est terminée. Merci d’avoir répondu !
   </div>
 
   <script>
@@ -100,7 +95,7 @@
   "As-tu été mis(e) à l’écart dans la cour par un ou plusieurs élèves ?",
   "Manges-tu seul quand tu manges au collège (class'échecs, ...) ?",
   "Est-ce qu’un ou plusieurs élèves t’empêchent de manger tranquillement au collège (class'échecs, ...) ?",
-  "Est-ce qu’un ou plusieurs élèves se moquent de toi ou t’insultent ?",
+  "Est-ce qu’un ou plusieurs élèves se moquent de toi ou t’insultent (par exemple, à propos de ton physique, de tes origines, de tes croyances ou de ton orientation sexuelle) ?",
   "Est-ce qu’un ou plusieurs élèves font courir des rumeurs sur toi ?",
   "Est-ce qu’un ou plusieurs élèves te rabaissent ou t’humilient ?",
   "Est-ce qu’un ou plusieurs élèves t’ont déjà menacé(e) ?",
@@ -108,26 +103,26 @@
   "Est-ce qu’un ou plusieurs élèves t’ont bousculé(e) volontairement ?",
   "As-tu été agressé(e) physiquement par un ou plusieurs élèves ?",
   "Est-ce qu’un ou plusieurs élèves t’ont volé des affaires ou ont menacé de le faire ?",
-  "As-tu participé à un jeu dangereux à la demande d’un ou plusieurs élèves ?",
-  "As-tu été embêté(e) aux toilettes ?",
-  "Est-ce qu’on a essayé de te retirer tes habits ?",
-  "As-tu reçu des messages insultants ou menaçants en ligne ?",
-  "Un ou plusieurs élèves font-ils circuler des photos ou messages sans ton accord ?",
-  "Des photos ou vidéos intimes de toi ont-elles circulé sans ton accord ?",
-  "Tes coordonnées ont-elles circulé sans ton accord ?",
-  "Es-tu victime d’insultes à caractère sexuel ?",
-  "As-tu subi des violences à caractère sexuel ?",
+  "As-tu participé à un jeu qui te semble dangereux à la demande d’un ou plusieurs élèves ?",
+  "As-tu été embêté(e) quand tu étais aux toilettes par un ou plusieurs élèves ?",
+  "Est-ce qu’un ou plusieurs élèves ont essayé de te retirer tes habits ?",
+  "As-tu vu ou reçu des messages insultants ou menaçants te concernant, venant d'un ou plusieurs élèves, sur un téléphone portable, sur les réseaux sociaux ou sur une plateforme en ligne ?",
+  "Un ou plusieurs élèves font-ils circuler sans ton accord, des photos ou messages sur toi, sur un téléphone portable, sur les réseaux sociaux ou sur une plateforme de jeu en ligne ?",
+  "Un ou plusieurs élèves font-ils circuler sans ton accord, des photos ou des vidéos intimes de toi sur un téléphone portable, sur les réseaux sociaux ou sur une plateforme de jeu en ligne ?",
+  "Un ou plusieurs élèves font-ils circuler sans ton accord, tes coordonnées sur un téléphone portable, sur les réseaux sociaux ou sur une plateforme de jeu en ligne ?",
+  "Es-tu victime d’insultes à caractère sexuel de la part d’un ou plusieurs élèves sur un téléphone portable, sur les réseaux sociaux ou sur une plateforme de jeu en ligne ?",
+  "As-tu subi des violences à caractère sexuel (attouchements, baisers forcés, voyeurisme, etc.) de la part d'un ou plusieurs élèves ?",
   // Nouveau bloc Oui/Non :
   "Est-ce toujours par le ou les mêmes élèves ?",
   "As-tu déjà demandé de l'aide à un(e) autre élève ?",
   "As-tu déjà demandé de l'aide à tes parents ?",
   "As-tu déjà demandé de l'aide à un personnel éducatif ?",
   // Nouveau bloc Oui/Non :
-  "As-tu au moins un(e) ami(e) dans ton établissement ?",
+  "As-tu au moins un(e) ami(e) dans ton collège ?",
   "Connais-tu le numéro de téléphone contre le harcèlement 3018 ?",
   "Si oui, as-tu déjà appelé ou as-tu eu l'intention de le faire ?",
   "As-tu déjà, avec d'autres élèves, embêté un(e) autre élève en te moquant de lui ou d'elle, en répétant des rumeurs à son sujet, en le ou la bousculant ou en le ou la mettant à l'écart ?",
-  "Connais-tu un(e) élève harcélé(e) dans ton établissement ?",
+  "Connais-tu un(e) élève harcélé(e) dans ton collège ?",
   "Connais-tu un(e) élève harcelé(e) dans ta classe ?"
 ];
     function startQuestionnaire() {
