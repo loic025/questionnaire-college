@@ -1,4 +1,4 @@
-nimport os
+import os
 import json
 from flask import Flask, request, jsonify, send_from_directory
 import gspread
